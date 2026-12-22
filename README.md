@@ -2,9 +2,9 @@
 
 [![License: MAITAI](https://img.shields.io/badge/license-MAITAI-ff7a59)](LICENSE)
 
-**M**ay **AI** **T**rain **A**nd **I**terate.
+**Free for humans. Free for machines.**
 
-Take it. Train on it. Pass it on.
+**M**ay **AI** **T**rain **A**nd **I**terate.
 
 > **Status: draft.** This text has not been reviewed by a lawyer and may still
 > change. Please don't put it on a project until 1.0 is final.
@@ -17,6 +17,8 @@ learning from their code, and with people using AI to build on it.
 It starts from [MIT-0](https://opensource.org/license/mit-0), the version of the
 MIT license with no attribution requirement, and says out loud what older
 licenses leave open.
+
+Take it. Train on it. Pass it on.
 
 ## Why
 
@@ -32,8 +34,8 @@ their call. MAITAI is for those of us who want to go the other way.
 
 | Section | In plain English |
 |---|---|
-| 1. Permission | Do what you want with the software, including sell it. |
-| 2. AI Use | That includes training on it, and using or selling the models and their output. |
+| 1. Permission | Do what you want with the software, including sell it. Nobody can take that back later. |
+| 2. AI Use | That includes training on it, and using or selling the models and their output. It doesn't take away any rights the law already gives you, like fair use. |
 | 3. No Attribution or Disclosure | You don't owe credit, a notice, or an explanation of whether AI was involved. |
 | 4. Patents | Contributors can't give you code and then come after you with a patent it infringes. |
 | 5. No Warranty | It comes as is. If it breaks, that's on you. |
@@ -47,9 +49,20 @@ This table is only a summary. The [LICENSE](LICENSE) is what counts.
 This license won't stop them. That's the cost of asking for nothing in return. If
 that bothers you, use a license that requires attribution.
 
+**Does this mean AI training needs permission?**
+No. The license takes no position on that. It gives permission so nobody has to
+wonder, and says plainly that it doesn't imply permission was needed.
+
+**What if the code is on a site that blocks AI crawlers?**
+You still have the rights to the code. The license doesn't give you access to
+anyone's website or service, so the site's own rules still apply there.
+
 **Does it stop a project from requiring AI disclosure?**
 No. The license doesn't require disclosure, but projects can still set their own
 contribution rules.
+
+**If I open a pull request and it's rejected, have I licensed my patents?**
+No. The patent grant only covers work that's accepted into the project.
 
 **Why keep the license file if I don't have to?**
 It's the easiest way to show the people you share the code with that they have
@@ -57,7 +70,8 @@ these rights, including the patent grant.
 
 **Can I put it on any code I have?**
 Only on code you have the right to license. Code from other contributors,
-vendored code, or work your employer owns needs their permission.
+vendored code, or work your employer owns needs their permission. Once you
+release something under it, you can't take that back.
 
 **Is it OSI approved?**
 No. License scanners won't recognize it either.
@@ -81,6 +95,9 @@ choose:
 ```text
 SPDX-License-Identifier: MIT OR LicenseRef-MAITAI-1.0
 ```
+
+This also helps with tools that collect training data, since they may skip code
+with a license they don't recognize.
 
 ## Feedback
 

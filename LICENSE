@@ -1,6 +1,6 @@
 MAITAI License
 May AI Train And Iterate
-Version 1.0 (draft 3)
+Version 1.0 (draft 4)
 
 Copyright <YEAR> <COPYRIGHT HOLDER>
 
@@ -13,6 +13,9 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so.
 
+The permissions in this license are perpetual, worldwide, non-exclusive,
+royalty-free, and irrevocable.
+
 2. AI Use
 
 The permission above includes using the Software to train, fine-tune,
@@ -20,8 +23,12 @@ evaluate, prompt, or otherwise develop or operate machine learning systems,
 and using, distributing, and selling the resulting models and their output,
 including output that reproduces the Software.
 
-This permission prevails over any conflicting machine-readable signal about
-AI use that accompanies the Software.
+No machine-readable signal about AI use limits the rights granted by this
+license. This license does not grant access to any website or service.
+
+Nothing in this license limits rights anyone has under applicable law,
+including fair use, fair dealing, and other exceptions to copyright, or
+implies that permission is required where the law does not require it.
 
 3. No Attribution or Disclosure
 
@@ -31,17 +38,18 @@ AI was used to create or modify the Software or any work based on it.
 
 4. Patents
 
-A "Contributor" is a copyright holder named above, or anyone who
-intentionally submits work for inclusion in the Software under this license.
-Using, modifying, or redistributing the Software does not by itself make
-anyone a Contributor.
+A "Contributor" is a copyright holder named above, or any person or legal
+entity that intentionally submits work, directly or through someone
+authorized to act for it, that is accepted into the Software under this
+license. Using, modifying, or redistributing the Software does not by itself
+make anyone a Contributor.
 
 Each Contributor grants everyone a perpetual, worldwide, royalty-free,
-irrevocable license, under any patent claims they can license that are
-necessarily infringed by their contribution, alone or combined with the
-Software, to make, use, sell, offer for sale, import, and otherwise transfer
-the Software. This grant applies whether or not a copy of the Software
-includes this license or identifies its Contributors.
+irrevocable license, under any patent claims it can license that are
+necessarily infringed by its contributions, alone or combined with the
+Software, to make, have made, use, sell, offer for sale, import, and
+otherwise transfer the Software. This grant applies whether or not a copy of
+the Software includes this license or identifies its Contributors.
 
 5. No Warranty
 
@@ -53,8 +61,10 @@ OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
 ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
-6. Pass It On
+6. Pass It On (Optional)
 
-None of this is required. If the Software helped you, consider releasing
-something of your own under this license, so the next person, or the next
-model, can build on it too. And if we ever meet, the mai tais are on you.
+Nothing in this section is a condition of this license.
+
+If the Software helped you, consider releasing something of your own under
+this license, so the next person, or the next model, can build on it too. And
+if we ever meet, the mai tais are on you.
