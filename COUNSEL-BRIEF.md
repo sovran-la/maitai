@@ -36,11 +36,22 @@ model or its output." If that isn't enough, what wording would be?
 
 ### 2. Patents and model output (section 4)
 
-If a model reproduces patented functionality from the Software in another
-project, does the patent grant cover that project? The grant covers "the
-Software," and the draft is silent on output. We lean toward leaving this out of
-1.0, because a wider grant may deter corporate contributors. Is silence safe, or
-should the license state the limit?
+Does the patent grant follow patented code when part of the Software ends up in
+another project, whether a person or an AI put it there? The grant covers "the
+Software," and the draft is silent on copied portions and model output.
+
+This is the coverage we intend:
+
+| Scenario | Intended patent coverage |
+|---|---|
+| Someone uses a MAITAI library in a commercial product | Yes |
+| Someone copies one patented function by hand into another project | Yes, if the grant can reach part of the Software |
+| An AI reproduces that same function verbatim | Same as copying by hand |
+| An AI writes a different implementation of the same patented idea | No |
+
+The last row is a firm limit. Covering it would license a Contributor's patent for
+any code, not just the Software. Does section 4 already produce these results? If
+not, what wording would?
 
 ### 3. Patents acquired later (section 4)
 
@@ -64,14 +75,18 @@ given that no one pays or signs anything? In the US, how should we treat
 some licenses, including nonexclusive ones, starting 35 years after the grant,
 whatever the agreement says. Works made for hire are excluded.
 
+In the EU, how do authors' moral rights affect section 3? In some countries,
+including France, the right to be credited is inalienable, so it may survive a
+license that doesn't require attribution.
+
 ## Deliberate choices
 
 These are intentional. Please flag one only if it creates a legal problem.
 
 - **No patent retaliation clause.** Ending someone's patent license if they sue
   would be a condition on users.
-- **Nothing stops someone from claiming the work as their own.** That is the cost
-  of requiring no attribution.
+- **No attribution requirement.** The license itself imposes no obligation to
+  credit the original author or preserve authorship information.
 - **Fair use is preserved.** Granting permission to train is not meant to imply
   that permission was needed.
 - **Section 6 is a request.** It says outright that nothing in it is a condition.

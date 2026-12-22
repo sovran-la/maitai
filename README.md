@@ -7,7 +7,8 @@
 **M**ay **AI** **T**rain **A**nd **I**terate.
 
 > **Status: draft.** This text has not been reviewed by a lawyer and may still
-> change. Please don't put it on a project until 1.0 is final.
+> change. Please don't put it on a project until 1.0 is final. The open legal
+> questions are in [COUNSEL-BRIEF.md](COUNSEL-BRIEF.md).
 
 ## What this is
 
