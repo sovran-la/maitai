@@ -20,9 +20,10 @@ licenses leave open.
 
 Take it. Train on it. Pass it on.
 
-> **1.0 is open for public comment through January 31, 2027.** The wording is
-> frozen at draft 5. [Open an issue](https://github.com/sovran-la/maitai/issues)
-> to challenge it. We'll answer every one, then publish 1.0.
+> **1.0 is open for public comment through January 31, 2027.** Draft 5 is the
+> text under review. [Open an issue](https://github.com/sovran-la/maitai/issues)
+> to challenge it. We'll answer every one, make the changes that hold up, and
+> then publish 1.0.
 
 ## Why
 
