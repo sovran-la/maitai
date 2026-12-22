@@ -1,0 +1,90 @@
+# MAITAI
+
+[![License: MAITAI](https://img.shields.io/badge/license-MAITAI-ff7a59)](LICENSE)
+
+**M**ay **AI** **T**rain **A**nd **I**terate.
+
+Take it. Train on it. Pass it on.
+
+> **Status: draft.** This text has not been reviewed by a lawyer and may still
+> change. Please don't put it on a project until 1.0 is final.
+
+## What this is
+
+MAITAI is a permissive software license for people who are fine with AI
+learning from their code, and with people using AI to build on it.
+
+It starts from [MIT-0](https://opensource.org/license/mit-0), the version of the
+MIT license with no attribution requirement, and says out loud what older
+licenses leave open.
+
+## Why
+
+The licenses most of us use were written before anyone trained a model on source
+code. MIT lets you do nearly anything, as long as its notice goes along with
+"copies or substantial portions" of the software. What does that mean for a
+model's weights, or for the code it writes? There's no settled answer.
+
+Some projects have responded by locking AI out or adding disclosure rules. That's
+their call. MAITAI is for those of us who want to go the other way.
+
+## What it says
+
+| Section | In plain English |
+|---|---|
+| 1. Permission | Do what you want with the software, including sell it. |
+| 2. AI Use | That includes training on it, and using or selling the models and their output. |
+| 3. No Attribution or Disclosure | You don't owe credit, a notice, or an explanation of whether AI was involved. |
+| 4. Patents | Contributors can't give you code and then come after you with a patent it infringes. |
+| 5. No Warranty | It comes as is. If it breaks, that's on you. |
+| 6. Pass It On | A request, not a rule. |
+
+This table is only a summary. The [LICENSE](LICENSE) is what counts.
+
+## Questions
+
+**Can someone take my code and pass it off as their own?**
+This license won't stop them. That's the cost of asking for nothing in return. If
+that bothers you, use a license that requires attribution.
+
+**Does it stop a project from requiring AI disclosure?**
+No. The license doesn't require disclosure, but projects can still set their own
+contribution rules.
+
+**Why keep the license file if I don't have to?**
+It's the easiest way to show the people you share the code with that they have
+these rights, including the patent grant.
+
+**Can I put it on any code I have?**
+Only on code you have the right to license. Code from other contributors,
+vendored code, or work your employer owns needs their permission.
+
+**Is it OSI approved?**
+No. License scanners won't recognize it either.
+
+## Using it
+
+Once 1.0 is final:
+
+1. Copy [LICENSE](LICENSE) into your project and fill in the year and copyright
+   holder.
+2. Set your license identifier. MAITAI isn't on the SPDX list, so it needs a
+   `LicenseRef`:
+
+   ```text
+   SPDX-License-Identifier: LicenseRef-MAITAI-1.0
+   ```
+
+If your users need a license their tools already know, offer both and let them
+choose:
+
+```text
+SPDX-License-Identifier: MIT OR LicenseRef-MAITAI-1.0
+```
+
+## Feedback
+
+Open an issue. Problems with the wording are especially welcome while this is a
+draft.
+
+Nothing here is legal advice.
