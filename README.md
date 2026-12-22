@@ -34,10 +34,10 @@ their call. MAITAI is for those of us who want to go the other way.
 
 | Section | In plain English |
 |---|---|
-| 1. Permission | Do what you want with the software, including sell it. Nobody can take that back later. |
-| 2. AI Use | That includes training on it, and using or selling the models and their output. It doesn't take away any rights the law already gives you, like fair use. |
+| 1. Permission | Do what you want with the software, including sell it. The license grants this irrevocably. |
+| 2. AI Use | That includes training on it, and using or selling the models and their output. It covers people who receive a model or its output, too. It doesn't take away any rights the law already gives you, like fair use. |
 | 3. No Attribution or Disclosure | You don't owe credit, a notice, or an explanation of whether AI was involved. |
-| 4. Patents | Contributors can't give you code and then come after you with a patent it infringes. |
+| 4. Patents | Contributors license you any patents they control that their contributions need. |
 | 5. No Warranty | It comes as is. If it breaks, that's on you. |
 | 6. Pass It On | A request, not a rule. |
 
@@ -48,6 +48,10 @@ This table is only a summary. The [LICENSE](LICENSE) is what counts.
 **Can someone take my code and pass it off as their own?**
 This license won't stop them. That's the cost of asking for nothing in return. If
 that bothers you, use a license that requires attribution.
+
+**Can a company train a proprietary model on my code, charge for it, and give nothing back?**
+Yes, and that's on purpose. We'd love for them to share something back, but
+that's their call.
 
 **Does this mean AI training needs permission?**
 No. The license takes no position on that. It gives permission so nobody has to
@@ -70,8 +74,12 @@ these rights, including the patent grant.
 
 **Can I put it on any code I have?**
 Only on code you have the right to license. Code from other contributors,
-vendored code, or work your employer owns needs their permission. Once you
-release something under it, you can't take that back.
+vendored code, or work your employer owns needs their permission. The grant is
+irrevocable, so be sure before you release something under it.
+
+**Can I change the license?**
+Copy the text freely. If you change the terms, change the name too, so MAITAI
+always means the same thing.
 
 **Is it OSI approved?**
 No. License scanners won't recognize it either.
@@ -89,15 +97,23 @@ Once 1.0 is final:
    SPDX-License-Identifier: LicenseRef-MAITAI-1.0
    ```
 
-If your users need a license their tools already know, offer both and let them
-choose:
+If your users need a license their tools already know, offer two and let them
+choose. Include the full text of both licenses in your project.
+
+MIT is the most widely recognized:
 
 ```text
 SPDX-License-Identifier: MIT OR LicenseRef-MAITAI-1.0
 ```
 
-This also helps with tools that collect training data, since they may skip code
-with a license they don't recognize.
+MIT-0 requires no attribution, so that holds whichever license they pick:
+
+```text
+SPDX-License-Identifier: MIT-0 OR LicenseRef-MAITAI-1.0
+```
+
+Offering a second license also helps with tools that collect training data,
+since they may skip code with a license they don't recognize.
 
 ## Feedback
 
