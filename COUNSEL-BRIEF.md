@@ -4,8 +4,8 @@ December 21, 2026 · Brandon Sneed
 
 ## What we need
 
-Please review MAITAI 1.0, draft 5, and answer the four questions below before we
-finalize it. The text is frozen until we hear from you.
+Please review MAITAI 1.0, draft 5, and answer the four questions below. The text is
+frozen for public comment through January 31, 2027, and then we'll publish 1.0.
 
 - **License text:** [LICENSE at commit 095ff16](https://github.com/sovran-la/maitai/blob/095ff16208cdaf1a388152a34bc5f52bb5a011f2/LICENSE)
 - **Plain-English summary and FAQ:** [README at the same commit](https://github.com/sovran-la/maitai/blob/095ff16208cdaf1a388152a34bc5f52bb5a011f2/README.md)

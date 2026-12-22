@@ -6,20 +6,23 @@
 
 **M**ay **AI** **T**rain **A**nd **I**terate.
 
-> **Status: draft.** This text has not been reviewed by a lawyer and may still
-> change. Please don't put it on a project until 1.0 is final. The open legal
-> questions are in [COUNSEL-BRIEF.md](COUNSEL-BRIEF.md).
+## We want our code to teach
 
-## What this is
+Every developer learned from someone else's code. We want the next generation to
+have the same chance, and the models they build, too.
 
-MAITAI is a permissive software license for people who are fine with AI
-learning from their code, and with people using AI to build on it.
+MAITAI is a permissive software license for people who want AI to learn from
+their code, and want everyone to benefit from what comes out of it.
 
 It starts from [MIT-0](https://opensource.org/license/mit-0), the version of the
 MIT license with no attribution requirement, and says out loud what older
 licenses leave open.
 
 Take it. Train on it. Pass it on.
+
+> **1.0 is open for public comment through January 31, 2027.** The wording is
+> frozen at draft 5. [Open an issue](https://github.com/sovran-la/maitai/issues)
+> to challenge it. We'll answer every one, then publish 1.0.
 
 ## Why
 
@@ -82,6 +85,11 @@ irrevocable, so be sure before you release something under it.
 Copy the text freely. If you change the terms, change the name too, so MAITAI
 always means the same thing.
 
+**Has a lawyer reviewed it?**
+Not formally. It builds on language from MIT-0 and Apache 2.0, and the questions
+we think deserve a legal opinion are [public](COUNSEL-BRIEF.md). If you have one,
+open an issue.
+
 **Is it OSI approved?**
 No. License scanners won't recognize it either.
 
@@ -118,7 +126,7 @@ since they may skip code with a license they don't recognize.
 
 ## Feedback
 
-Open an issue. Problems with the wording are especially welcome while this is a
-draft.
+[Open an issue](https://github.com/sovran-la/maitai/issues), or join one of the
+open questions there. Tell us where it breaks.
 
 Nothing here is legal advice.
